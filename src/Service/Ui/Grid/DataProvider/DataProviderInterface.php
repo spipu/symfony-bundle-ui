@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace Spipu\UiBundle\Service\Ui\Grid\DataProvider;
 
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Service\Ui\Grid\GridRequest;
 use Spipu\UiBundle\Entity\Grid\Grid as GridDefinition;
 

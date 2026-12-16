@@ -16,7 +16,7 @@ namespace Spipu\UiBundle\Service\Ui\Grid\DataProvider;
 use DateTimeImmutable;
 use Doctrine\ORM\Query\Expr\Andx;
 use SortDirection;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Entity\Grid\Column;
 use Spipu\UiBundle\Entity\Grid\ColumnType;
 use Doctrine\ORM\EntityManagerInterface;

@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace Spipu\UiBundle\Service\Ui;
 
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Entity\Form\FieldSet;
 use Spipu\UiBundle\Entity\Form\Form;
 use Spipu\UiBundle\Event\FormDefinitionEvent;

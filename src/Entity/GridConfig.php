@@ -14,12 +14,15 @@ declare(strict_types=1);
 namespace Spipu\UiBundle\Entity;
 
 use Doctrine\ORM\Mapping as ORM;
+use Spipu\CoreBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\TimestampableInterface;
+use Spipu\CoreBundle\Entity\TimestampableTrait;
 
 #[ORM\Entity(repositoryClass: 'Spipu\UiBundle\Repository\GridConfigRepository')]
 #[ORM\HasLifecycleCallbacks]
 #[ORM\Table(name: "spipu_ui_grid_config")]
 #[ORM\UniqueConstraint(name: "UNIQ_GRID_CONFIG", columns: ["grid_identifier", "user_identifier", "name"])]
-class GridConfig
+class GridConfig implements EntityInterface, TimestampableInterface
 {
     use TimestampableTrait;
 

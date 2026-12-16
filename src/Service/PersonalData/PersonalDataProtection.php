@@ -14,7 +14,7 @@ declare(strict_types=1);
 namespace Spipu\UiBundle\Service\PersonalData;
 
 use Doctrine\ORM\EntityManagerInterface;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Exception\GridException;
 use Spipu\UiBundle\Exception\UiException;
 use Symfony\Component\PropertyAccess\Exception\ExceptionInterface;

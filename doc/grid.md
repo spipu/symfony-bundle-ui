@@ -330,7 +330,7 @@ Once a record no longer needs to be fully visible (a closed case, an order shipp
 Each entity is responsible for its own fields only. A rule is a service implementing `Spipu\UiBundle\Service\PersonalData\PersonalDataRuleInterface`, tagged `spipu.ui.personal-data.rule`:
 
 ```php
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Service\PersonalData\PersonalDataRuleInterface;
 
 class CustomerRule implements PersonalDataRuleInterface

@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace Spipu\UiBundle\Service\PersonalData;
 
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 
 /**
  * Personal data protection rule of an entity.

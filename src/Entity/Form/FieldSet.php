@@ -13,8 +13,8 @@ declare(strict_types=1);
 
 namespace Spipu\UiBundle\Entity\Form;
 
-use Spipu\UiBundle\Entity\PositionInterface;
-use Spipu\UiBundle\Entity\PositionTrait;
+use Spipu\CoreBundle\Entity\PositionInterface;
+use Spipu\CoreBundle\Entity\PositionTrait;
 
 class FieldSet implements PositionInterface
 {

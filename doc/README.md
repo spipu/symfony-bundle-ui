@@ -18,7 +18,6 @@ The **UiBundle** provides a reusable admin UI framework built on Twig, Bootstrap
 - **Options System** — `OptionsInterface` / `AbstractOptions` for controlled key-label lists used in grids and forms
 - **Personal data protection** — one rule per entity hides its personal data in grids, show pages and templates, excludes hidden entities from the grid filters and quick search, and denies their edition (see [Grid System](./grid.md#personal-data-protection))
 - **Twig Extensions** — `renderManager`, `getMenu`, `getTranslations`, `isClosure`, `executeClosure`, `is_personal_data_hidden_entity`, `is_personal_data_hidden_field` functions; `label_from_option`, `label_from_option_name` filters; `personal_data.display` macro
-- **Entity Traits** — `EntityInterface`, `TimestampableTrait` / `TimestampableInterface` for Doctrine entities
 - **Custom Form Types** — `IntegerUnitType` and `NumberUnitType` for inputs with unit suffixes
 - **Console Command** — `spipu:ui:grid-config:reset` to clear personalized grid configurations
 

@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace Spipu\UiBundle\Entity\Form;
 
-use Spipu\UiBundle\Entity\PositionInterface;
+use Spipu\CoreBundle\Entity\PositionInterface;
 
 class Form
 {

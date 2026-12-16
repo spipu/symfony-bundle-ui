@@ -7,7 +7,7 @@ namespace Spipu\UiBundle\Tests\Unit\Twig;
 use PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Tests\SpipuUiMock;
 use Spipu\UiBundle\Twig\OptionsExtension;
 use Symfony\Component\DependencyInjection\ContainerInterface;

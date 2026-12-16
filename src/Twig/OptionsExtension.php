@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace Spipu\UiBundle\Twig;
 
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Form\Options\OptionsInterface;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 use Twig\Error\Error as TwigError;

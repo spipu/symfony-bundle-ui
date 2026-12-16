@@ -32,7 +32,7 @@ Build a `Form` containing one or more `FieldSet` objects, each containing one or
 use Spipu\UiBundle\Entity\Form\Form;
 use Spipu\UiBundle\Entity\Form\FieldSet;
 use Spipu\UiBundle\Entity\Form\Field;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Service\Ui\Definition\EntityDefinitionInterface;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\Extension\Core\Type\EmailType;
@@ -435,50 +435,12 @@ Two Twig filters are available (provided by `OptionsExtension`):
 | `label_from_option` | Resolve a value to its label using an `OptionsInterface` instance |
 | `label_from_option_name` | Resolve a value to its label using an options class name string |
 
-## Entity Traits and Interfaces
+## Entity Interface
 
-### `EntityInterface`
+Any Doctrine entity used with `FormManager` or `ShowManager` must implement `Spipu\CoreBundle\Entity\EntityInterface`.
 
-```php
-interface EntityInterface
-{
-    public function getId(): ?int;
-}
-```
-
-Implement this on any Doctrine entity used with `FormManager` or `ShowManager`.
+The entity interfaces and traits (`EntityInterface`, `TimestampableInterface` / `TimestampableTrait`, `PositionInterface` / `PositionTrait`) are provided by the CoreBundle since 5.3: see its page `doc/entities.md`, which also describes the migration from 5.2.
 
 To hide personal data on show pages, define a personal data rule for the entity: the show template displays a "Hidden" marker for a protected field of a hidden entity, and `FormManager` refuses to edit a hidden entity. See [Personal data protection](./grid.md#personal-data-protection).
-
-### `TimestampableInterface` and `TimestampableTrait`
-
-Add automatic `createdAt` / `updatedAt` Doctrine lifecycle timestamps to an entity:
-
-```php
-use Spipu\UiBundle\Entity\EntityInterface;
-use Spipu\UiBundle\Entity\TimestampableInterface;
-use Spipu\UiBundle\Entity\TimestampableTrait;
-use Doctrine\ORM\Mapping as ORM;
-
-#[ORM\Entity]
-#[ORM\HasLifecycleCallbacks]
-class MyEntity implements EntityInterface, TimestampableInterface
-{
-    use TimestampableTrait;
-
-    #[ORM\Id]
-    #[ORM\GeneratedValue]
-    #[ORM\Column]
-    private ?int $id = null;
-
-    public function getId(): ?int { return $this->id; }
-}
-```
-
-The trait defines:
-- `$createdAt` — set once by `@PrePersist`
-- `$updatedAt` — set by `@PrePersist` and `@PreUpdate`
-- `getCreatedAt(): ?DateTimeInterface`
-- `getUpdatedAt(): ?DateTimeInterface`
 
 [back](./README.md)

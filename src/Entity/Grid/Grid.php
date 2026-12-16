@@ -13,9 +13,9 @@ declare(strict_types=1);
 
 namespace Spipu\UiBundle\Entity\Grid;
 
+use Spipu\CoreBundle\Entity\PositionInterface;
 use Spipu\UiBundle\Entity\GridConfig;
 use Spipu\UiBundle\Entity\OptionsTrait;
-use Spipu\UiBundle\Entity\PositionInterface;
 use Spipu\UiBundle\Exception\GridException;
 
 /**

@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace Spipu\UiBundle\Service\Ui;
 
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Entity\Grid\Action;
 use Spipu\UiBundle\Entity\Grid\Column;
 use Spipu\UiBundle\Entity\GridConfig as GridConfigEntity;

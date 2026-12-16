@@ -15,7 +15,7 @@ namespace Spipu\UiBundle\Service\Ui;
 
 use Doctrine\ORM\EntityManagerInterface;
 use Exception;
-use Spipu\UiBundle\Entity\EntityInterface;
+use Spipu\CoreBundle\Entity\EntityInterface;
 use Spipu\UiBundle\Entity\Form\FieldSet;
 use Spipu\UiBundle\Entity\Form\Form;
 use Spipu\UiBundle\Event\FormDefinitionEvent;
