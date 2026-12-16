@@ -12,7 +12,7 @@ class SpipuLoadingPopup {
                 '<div class="modal-dialog">' +
                     '<div class="modal-content text-center ">' +
                         '<div class="modal-title d-flex justify-content-center">' +
-                            '<span class="spinner-border text-success m-3"><span class="sr-only"></span></span>' +
+                            '<span class="spinner-border text-success m-3" aria-hidden="true"></span>' +
                             '<span class="mt-3 h4">' + this.message + '</span>' +
                         '</div>' +
                     '</div>' +
