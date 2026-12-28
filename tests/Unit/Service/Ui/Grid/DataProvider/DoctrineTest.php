@@ -141,7 +141,6 @@ class DoctrineTest extends AbstractTestCase
 
         $filters = ['foo' => 'bar'];
         $requestMock
-            ->expects($this->any())
             ->method('getFilters')
             ->willreturn($filters);
 

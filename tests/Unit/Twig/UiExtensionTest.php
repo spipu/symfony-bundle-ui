@@ -23,8 +23,7 @@ class UiExtensionTest extends TestCase
     {
         $menuManagerMock = $this->createMock(MenuManager::class);
 
-        $menuManagerMock->expects($this->any())
-            ->method('buildMenu')
+        $menuManagerMock->method('buildMenu')
             ->willReturnCallback(
                     function (string $currentItemCode = '') {
                         $item = new Item($currentItemCode, $currentItemCode);
