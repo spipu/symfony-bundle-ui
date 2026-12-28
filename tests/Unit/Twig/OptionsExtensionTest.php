@@ -78,6 +78,8 @@ class OptionsExtensionTest extends TestCase
         $this->assertSame('no', $extension->getLabelFromOption(false, $GoodOption));
         $this->assertSame('yes', $extension->getLabelFromOption(true, $GoodOption));
 
+        $this->assertSame('', $extension->getLabelFromOption(null, $GoodOption));
+
         $object = $this->createMock(EntityInterface::class);
         $object->expects($this->once())->method('getId')->willReturn(0);
         $this->assertSame('no', $extension->getLabelFromOption($object, $GoodOption));

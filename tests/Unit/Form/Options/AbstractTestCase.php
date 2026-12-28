@@ -37,6 +37,7 @@ abstract class AbstractTestCase extends TestCase
         $this->assertSame(true, $option->hasKey('1'));
 
         $this->assertSame(false, $option->hasKey(2));
+        $this->assertSame(false, $option->hasKey(null));
 
         $this->assertNotNull($option->getValueFromKey(false));
         $this->assertNotNull($option->getValueFromKey(0));
@@ -45,6 +46,7 @@ abstract class AbstractTestCase extends TestCase
         $this->assertNotNull($option->getValueFromKey(1));
 
         $this->assertNull($option->getValueFromKey(2));
+        $this->assertNull($option->getValueFromKey(null));
 
         $option->resetOptions();
     }

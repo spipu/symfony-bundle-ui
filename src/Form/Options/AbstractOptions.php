@@ -78,7 +78,9 @@ abstract class AbstractOptions implements OptionsInterface
             $key = (int) $key;
         }
 
-        $key ??= '';
+        if ($key === null) {
+            $key = '';
+        }
 
         return array_key_exists($key, $this->options);
     }
@@ -91,7 +93,9 @@ abstract class AbstractOptions implements OptionsInterface
             $key = (int) $key;
         }
 
-        $key ??= '';
+        if ($key === null) {
+            $key = '';
+        }
 
         return array_key_exists($key, $this->options) ? $this->options[$key] : null;
     }

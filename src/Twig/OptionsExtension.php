@@ -53,7 +53,9 @@ class OptionsExtension extends AbstractExtension
             $value = (int) $value;
         }
 
-        $value ??= '';
+        if ($value === null) {
+            $value = '';
+        }
 
         if (array_key_exists($value, $values)) {
             $value = $values[$value];
