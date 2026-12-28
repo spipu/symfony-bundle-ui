@@ -23,7 +23,6 @@ class OptionsExtensionTest extends TestCase
     {
         $mockContainer = $this->createMock(ContainerInterface::class);
         $mockContainer
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap(
                 [

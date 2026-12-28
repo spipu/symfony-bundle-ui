@@ -29,7 +29,6 @@ class GridConfigTest extends TestCase
         $gridConfigRepository = $testCase->createMock(GridConfigRepository::class);
 
         $gridConfigRepository
-            ->expects($testCase->any())
             ->method('getUserConfigById')
             ->willReturnCallback(
                 function (string $gridIdentifier, string $userIdentifier, int $gridConfigId)
@@ -43,7 +42,6 @@ class GridConfigTest extends TestCase
             );
 
         $gridConfigRepository
-            ->expects($testCase->any())
             ->method('getUserConfigByName')
             ->willReturnCallback(
                 function (string $gridIdentifier, string $userIdentifier, string $name)
@@ -53,7 +51,6 @@ class GridConfigTest extends TestCase
             );
 
         $gridConfigRepository
-            ->expects($testCase->any())
             ->method('getUserConfigs')
             ->willReturnCallback(
                 function (string $gridIdentifier, string $userIdentifier)
