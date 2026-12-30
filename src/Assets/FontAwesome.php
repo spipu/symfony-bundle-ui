@@ -23,7 +23,7 @@ class FontAwesome implements AssetInterface
 {
     private string $version;
 
-    public function __construct(string $version = '7.2.0')
+    public function __construct(string $version = '7.3.1')
     {
         $this->version = $version;
     }
